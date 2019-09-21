@@ -1,4 +1,4 @@
-# LibriSpeech Preprocessing
+# LibriSpeech Preprocessing for Mockingjay
 Preprocessing scripts may be executed directly if the LibriSpeech dataset is placed under [`data/`](data/). The extracted data, which is ready for training, will be stored under the same [`data/`](data/) directory by default. 
 ```bash
 # Defualt
