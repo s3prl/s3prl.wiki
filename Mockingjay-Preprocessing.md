@@ -14,7 +14,7 @@ python3 preprocess.py --data_path=<path to LibriSpeech on your computer>
 You may check the parameter type and default value by using the option ```--help``` for each script.
 
 # Downstream Task Preprocessing - Phone Classification
-Unzip the processed [phone alignment dataset](http://bit.ly/libri_alignment) for LibriSpeech, generated using the [Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/).
+Download the [phone alignment dataset](http://bit.ly/libri_alignment) for LibriSpeech, generated using the [Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/). The downloaded [`libri_alignment.zip`](http://bit.ly/libri_alignment) should be placed under the [`data/`](data/) directory and unzipped:
 ```bash
 cd data
 unzip libri_alignment.zip
