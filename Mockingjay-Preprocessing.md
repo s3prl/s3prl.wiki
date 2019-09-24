@@ -1,4 +1,4 @@
-# LibriSpeech Preprocessing for Mockingjay
+## LibriSpeech Preprocessing for Mockingjay
 Preprocessing scripts may be executed directly if the LibriSpeech dataset is placed under [`data/`](data/). The extracted data, which is ready for training, will be stored under the same [`data/`](data/) directory by default. 
 ```bash
 # Defualt
@@ -13,7 +13,7 @@ python3 preprocess.py --data_path=<path to LibriSpeech on your computer>
 ```
 You may check the parameter type and default value by using the option ```--help``` for each script.
 
-# Downstream Task Preprocessing - Phone Classification
+## Downstream Task Preprocessing - Phone Classification
 Download the [phone alignment dataset](http://bit.ly/libri_alignment) for LibriSpeech, generated using the [Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/). The downloaded [`libri_alignment.zip`](http://bit.ly/libri_alignment) should be placed under the [`data/`](data/) directory and unzipped:
 ```bash
 cd data
@@ -24,7 +24,7 @@ Use the following command to run LibriSpeech phone alignment preprocessing:
 python3 preprocess_alignment.py
 ```
 
-# Downstream Task Preprocessing - Sentiment Classification
+## Downstream Task Preprocessing - Sentiment Classification
 CMU-MOSI sentiment analysis dataset installation, the first step is to download the SDK:
 ```bash
 git clone git@github.com:A2Zadeh/CMU-MultimodalSDK.git
