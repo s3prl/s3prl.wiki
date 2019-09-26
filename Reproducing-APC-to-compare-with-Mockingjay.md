@@ -20,5 +20,5 @@ apc = get_apc_model(path)
 # inference
 feats = apc.forward(batch_x=spec, all_layers=False) # feats shape:  (batch_size, seq_len, rnn_hidden_size)
 # or
-feats = apc.forward(batch_x=spec, all_layers=True) # feats shape:  (num_layers, batch_size, seq_len, rnn_hidden_size)
+feats = apc.forward(batch_x=spec, all_layers=True) # feats shape:  (batch_size, num_layers, seq_len, rnn_hidden_size)
 ```
