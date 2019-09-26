@@ -5,6 +5,8 @@ Run the following command to train a phone classifier:
 python3 runner_mockingjay.py --train_phone
 # using mockingjay representations
 python3 runner_mockingjay.py --train_phone --run_mockingjay
+# using apc representations
+python3 runner_mockingjay.py --train_phone --run_apc
 ```
 Run the following command to test representations using the phone classifier:
 ```bash
@@ -12,8 +14,9 @@ Run the following command to test representations using the phone classifier:
 python3 runner_mockingjay.py --test_phone
 # testing mockingjay representations
 python3 runner_mockingjay.py --test_phone --run_mockingjay
+# testing apc representations
+python3 runner_mockingjay.py --test_phone --run_apc
 ```
-Note that the arguments ```--ckpdir=XXX --ckpt=XXX``` needs to be set correctly for the above command to run properly.
 
 ## Task 2 - Training and Testing of the Sentimental Classification Task
 Run the following command to train a sentiment classifier:
@@ -22,6 +25,8 @@ Run the following command to train a sentiment classifier:
 python3 runner_mockingjay.py --train_sentiment
 # using mockingjay representations
 python3 runner_mockingjay.py --train_sentiment --run_mockingjay
+# using apc representations
+python3 runner_mockingjay.py --train_sentiment --run_apc
 ```
 Run the following command to test representations using the phone classifier:
 ```bash
@@ -29,8 +34,9 @@ Run the following command to test representations using the phone classifier:
 python3 runner_mockingjay.py --test_sentiment
 # testing mockingjay representations
 python3 runner_mockingjay.py --test_sentiment --run_mockingjay
+# testing apc representations
+python3 runner_mockingjay.py --test_sentiment --run_apc
 ```
-Note that the arguments ```--ckpdir=XXX --ckpt=XXX``` needs to be set correctly for the above command to run properly.
 
 ## Task 3 - Training and Testing of the Speaker Verification Task
 Run the following command to train a sentiment classifier:
@@ -39,6 +45,8 @@ Run the following command to train a sentiment classifier:
 python3 runner_mockingjay.py --train_speaker
 # using mockingjay representations
 python3 runner_mockingjay.py --train_speaker --run_mockingjay
+# using apc representations
+python3 runner_mockingjay.py --train_speaker --run_apc
 ```
 Run the following command to test representations using the phone classifier:
 ```bash
@@ -46,5 +54,7 @@ Run the following command to test representations using the phone classifier:
 python3 runner_mockingjay.py --test_sentiment
 # testing mockingjay representations
 python3 runner_mockingjay.py --test_sentiment --run_mockingjay
+# testing apc representations
+python3 runner_mockingjay.py --test_sentiment --run_apc
 ```
-Note that the arguments ```--ckpdir=XXX --ckpt=XXX``` needs to be set correctly for the above command to run properly.
+### Note that the arguments ```--ckpdir --ckptY --dckpt --apc_path``` needs to be set correctly for the above command to run properly.
