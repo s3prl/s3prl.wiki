@@ -14,8 +14,8 @@ Once a model was trained, use the following python code to generate APC represen
 from runner_apc import get_apc_model
 
 # load and set the pre-trained model
-path = './result/result_apc/apc_libri_sd1337/apc-epoch-100.ckpt'
-apc = get_apc_model(path)
+example_path = './result/result_apc/apc_libri_sd1337/apc-500000.ckpt'
+apc = get_apc_model(example_path)
 
 # inference
 feats = apc.forward(batch_x=spec, all_layers=False) # feats shape:  (batch_size, seq_len, rnn_hidden_size)
