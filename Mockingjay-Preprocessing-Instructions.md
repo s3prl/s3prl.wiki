@@ -10,6 +10,7 @@ Run preprocessing with the following command to change input directory:
 ```bash
 python3 preprocess.py --data_path=<path to LibriSpeech on your computer> 
 ```
+If you encounter a subprocess problem like [this](https://imgur.com/a/3rvApMZ) problem, install [sentencepiece](https://github.com/google/sentencepiece#build-and-install-sentencepiece).
 There are other `feature_type` available, including: `=fbank`, `=mfcc`. You may check the parameter type and default value by using the option ```--help``` for each script.
 
 ## Downstream Task Preprocessing - Phone Classification
