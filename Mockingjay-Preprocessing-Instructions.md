@@ -2,16 +2,15 @@
 Preprocessing scripts may be executed directly if the LibriSpeech dataset is placed under [`data/`](data/). The extracted data, which is ready for training, will be stored under the same [`data/`](data/) directory by default. 
 ```bash
 # Defualt
-python3 preprocess.py --feature_type=fbank
-# To train on different input / output target features:
 python3 preprocess.py --feature_type=mel
+# To train on different input / output target features:
 python3 preprocess.py --feature_type=linear 
 ```
 Run preprocessing with the following command to change input directory:
 ```bash
 python3 preprocess.py --data_path=<path to LibriSpeech on your computer> 
 ```
-You may check the parameter type and default value by using the option ```--help``` for each script.
+There are other `feature_type` available, including: `=fbank`, `=mfcc`. You may check the parameter type and default value by using the option ```--help``` for each script.
 
 ## Downstream Task Preprocessing - Phone Classification
 Download the [phone alignment dataset](http://bit.ly/libri_alignment) for LibriSpeech, generated using the [Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/). The downloaded [`libri_alignment.zip`](http://bit.ly/libri_alignment) should be placed under the [`data/`](data/) directory and unzipped:
