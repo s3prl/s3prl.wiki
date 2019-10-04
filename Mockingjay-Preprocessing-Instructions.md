@@ -6,6 +6,18 @@ python3 preprocess.py --feature_type=mel
 # To train on different input / output target features:
 python3 preprocess.py --feature_type=linear 
 ```
+The datasets that needs to be processed are: 0, 1, and 5:
+```
+0 : train-clean-100
+1 : train-clean-360
+2 : train-other-500
+3 : dev-clean
+4 : dev-other
+5 : test-clean
+6 : test-other
+```
+Enter the index once the preprocessing script is executed: `0 1 5`.
+
 Run preprocessing with the following command to change input directory:
 ```bash
 python3 preprocess.py --data_path=<path to LibriSpeech on your computer> 
