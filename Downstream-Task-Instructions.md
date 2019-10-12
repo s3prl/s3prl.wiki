@@ -6,7 +6,7 @@ python3 runner_mockingjay.py --train_phone
 # using mockingjay representations
 python3 runner_mockingjay.py --train_phone --run_mockingjay
 # fine-tune the mockingjay model on downstream tasks
-python3 runner_mockingjay.py --train_phone --run_mockingjay --fine_tune
+python3 runner_mockingjay.py --train_phone --run_mockingjay --fine_tune --config=config/mockingjay_libri_MelBase.yaml --ckpt=mockingjay_libri_sd1337_MelBase/mockingjay-500000.ckpt
 # using apc representations
 python3 runner_mockingjay.py --train_phone --run_apc
 ```
@@ -17,7 +17,7 @@ python3 runner_mockingjay.py --test_phone
 # testing mockingjay representations
 python3 runner_mockingjay.py --test_phone --run_mockingjay
 # testing the fine-tuned mockingjay model on downstream tasks
-python3 runner_mockingjay.py --test_phone --run_mockingjay --fine_tune
+python3 runner_mockingjay.py --test_phone --run_mockingjay --fine_tune --config=config/mockingjay_libri_MelBase.yaml --dckpt=mockingjay_phone_libri_sd1337_MelBaseFT_topline/mockingjay-500000.ckpt
 # testing apc representations
 python3 runner_mockingjay.py --test_phone --run_apc
 ```
@@ -30,7 +30,7 @@ python3 runner_mockingjay.py --train_sentiment
 # using mockingjay representations
 python3 runner_mockingjay.py --train_sentiment --run_mockingjay
 # fine-tune the mockingjay model on downstream tasks
-python3 runner_mockingjay.py --train_sentiment --run_mockingjay --fine_tune
+python3 runner_mockingjay.py --train_sentiment --run_mockingjay --fine_tune --config=config/mockingjay_libri_MelBase.yaml --ckpt=mockingjay_libri_sd1337_MelBase/mockingjay-500000.ckpt
 # using apc representations
 python3 runner_mockingjay.py --train_sentiment --run_apc
 ```
@@ -41,7 +41,7 @@ python3 runner_mockingjay.py --test_sentiment
 # testing mockingjay representations
 python3 runner_mockingjay.py --test_sentiment --run_mockingjay
 # testing the fine-tuned mockingjay model on downstream tasks
-python3 runner_mockingjay.py --test_sentiment --run_mockingjay --fine_tune
+python3 runner_mockingjay.py --test_sentiment --run_mockingjay --fine_tune --config=config/mockingjay_libri_MelBase.yaml --dckpt=mockingjay_sentiment_libri_sd1337_MelBaseFT_topline/mockingjay-500000.ckpt
 # testing apc representations
 python3 runner_mockingjay.py --test_sentiment --run_apc
 ```
@@ -54,7 +54,7 @@ python3 runner_mockingjay.py --train_speaker
 # using mockingjay representations
 python3 runner_mockingjay.py --train_speaker --run_mockingjay
 # fine-tune the mockingjay model on downstream tasks
-python3 runner_mockingjay.py --train_speaker --run_mockingjay --fine_tune
+python3 runner_mockingjay.py --train_speaker --run_mockingjay --fine_tune --config=config/mockingjay_libri_MelBase.yaml --ckpt=mockingjay_libri_sd1337_MelBase/mockingjay-500000.ckpt
 # using apc representations
 python3 runner_mockingjay.py --train_speaker --run_apc
 ```
@@ -65,7 +65,7 @@ python3 runner_mockingjay.py --test_speaker
 # testing mockingjay representations
 python3 runner_mockingjay.py --test_speaker --run_mockingjay
 # testing the fine-tuned mockingjay model on downstream tasks
-python3 runner_mockingjay.py --test_speaker --run_mockingjay --fine_tune
+python3 runner_mockingjay.py --test_speaker --run_mockingjay --fine_tune --config=config/mockingjay_libri_MelBase.yaml --dckpt=mockingjay_speaker_libri_sd1337_MelBaseFT_topline/mockingjay-500000.ckpt
 # testing apc representations
 python3 runner_mockingjay.py --test_speaker --run_apc
 ```
