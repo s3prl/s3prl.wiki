@@ -66,3 +66,12 @@ Use the following command to run preprocess:
 ```bash
 python3 preprocess_mosi.py --feature_type=mel --data_path=<MOSI RAW SEGMENTED AUDIO FILE DIR>
 ```
+## TIMIT Preprocessing for Mockingjay
+Preprocessing scripts may be executed directly if the TIMIT dataset is placed under [`data/`](data/). The extracted data, which is ready for training, will be stored under the same [`data/`](data/) directory by default. 
+```bash
+python3 preprocess_timit.py --feature_type=mel
+```
+Run preprocessing with the following command to change input directory:
+```bash
+python3 preprocess_timit.py --data_path=<path to TIMIT on your computer> 
+```
