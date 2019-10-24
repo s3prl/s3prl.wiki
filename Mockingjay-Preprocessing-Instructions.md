@@ -38,12 +38,12 @@ python3 preprocess_alignment.py
 ```
 
 ## Downstream Task Preprocessing - Sentiment Classification
-The **AUDIO FILES** can be downloaded from [here](http://immortal.multicomp.cs.cmu.edu/raw_datasets/CMU_MOSI.zip)
-After unzipping, the target directory can be located at `Raw/Audio/Full/WAV_16000`.
+The **AUDIO FILES** can be downloaded from [here](http://immortal.multicomp.cs.cmu.edu/raw_datasets/CMU_MOSEI.zip)
+After unzipping, the target audio files will be located at `Raw/Audio/Full/WAV_16000`.
 
 Use the following command to run preprocess:
 ```bash
-python3 preprocess_mosei/segment_mosei.py --data_path=<AUDIO ROOT DIR>/Raw/Audio/Full/WAV_16000
+python3 preprocess_mosei/segment_mosei.py --data_path=<MOSEI_ROOT_DIR>/Raw/Audio/Full/WAV_16000
 python3 preprocess_mosei/extract_mosei.py
 python3 preprocess_mosei/length_mosei.py
 ```
