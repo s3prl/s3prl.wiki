@@ -38,34 +38,16 @@ python3 preprocess_alignment.py
 ```
 
 ## Downstream Task Preprocessing - Sentiment Classification
-CMU-MOSI sentiment analysis dataset installation, the first step is to download the SDK:
-```bash
-git clone git@github.com:A2Zadeh/CMU-MultimodalSDK.git
-```
-
-Then add the cloned folder to your `$PYTHONPATH` environment variable. For example, you can do so by adding the following line (replace the path with your actual path of course) to your `~/.bashrc` file. 
-```bash
-export PYTHONPATH="/path/to/cloned/directory/CMU-MultimodalSDK:$PYTHONPATH"
-```
-In order to load the mmsdk package, make sure the update of PYTHONPATH in `.bashrc` is successful .
-
-The following python packages are required: h5py, validators, tqdm. The setup.py will install them for you. You can also manually install them using pip by:
-```bash
-pip3 install h5py validators tqdm numpy argparse requests
-```
-
-The **AUDIO FILES** can be downloaded from [here](http://immortal.multicomp.cs.cmu.edu/raw_datasets/CMU_MOSI.zip), or use the following commands:
-```bash
-cd data
-wget http://immortal.multicomp.cs.cmu.edu/raw_datasets/CMU_MOSI.zip
-unzip CMU_MOSI.zip
-```
-After unzipping, the target directory can be located at `Raw/Audio/WAV_16000/Segmented`.
+The **AUDIO FILES** can be downloaded from [here](http://immortal.multicomp.cs.cmu.edu/raw_datasets/CMU_MOSI.zip)
+After unzipping, the target directory can be located at `Raw/Audio/Full/WAV_16000`.
 
 Use the following command to run preprocess:
 ```bash
-python3 preprocess_mosi.py --feature_type=mel --data_path=<MOSI RAW SEGMENTED AUDIO FILE DIR>
+python3 preprocess_mosei/segment_mosei.py --data_path=<AUDIO ROOT DIR>/Raw/Audio/Full/WAV_16000
+python3 preprocess_mosei/extract_mosei.py
+python3 preprocess_mosei/length_mosei.py
 ```
+
 ## TIMIT Preprocessing for Mockingjay
 Preprocessing scripts may be executed directly if the TIMIT dataset is placed under [`data/`](data/). The extracted data, which is ready for training, will be stored under the same [`data/`](data/) directory by default. 
 ```bash
