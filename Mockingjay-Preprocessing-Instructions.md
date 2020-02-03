@@ -36,6 +36,11 @@ Use the following command to run LibriSpeech phone alignment preprocessing:
 ```bash
 python3 preprocess_alignment.py
 ```
+To use the CPC phone alignment data, use the following command:
+```bash
+cd data/cpc_phone
+unzip converted_aligned_phones.zip
+```
 
 ## Downstream Task Preprocessing - Sentiment Classification
 The **AUDIO FILES** can be downloaded from [here](http://immortal.multicomp.cs.cmu.edu/raw_datasets/CMU_MOSEI.zip). After unzipping, the target audio files will be located at `Raw/Audio/Full/WAV_16000`.
