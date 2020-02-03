@@ -21,6 +21,22 @@ python3 runner_mockingjay.py --test_phone --run_mockingjay --fine_tune --config=
 # testing apc representations
 python3 runner_mockingjay.py --test_phone --run_apc
 ```
+To link and compare with the [CPC work](https://arxiv.org/pdf/1807.03748.pdf), we can train with the identical aligned phone labels and train/test split as in the CPC paper, edit the following attributes in your `.yaml` config files, and use the following commands:
+```yaml
+# mockingjay_libri.yaml
+phone_path: 'data/cpc_phone'
+train_set: ['train-clean-100']  
+```
+```bash
+# using spectrogram as baseline
+python3 runner_mockingjay.py --train_cpc_phone
+# using mockingjay representations
+python3 runner_mockingjay.py --train_cpc_phone --run_mockingjay
+# fine-tune the mockingjay model on downstream tasks
+python3 runner_mockingjay.py --train_cpc_phone --run_mockingjay --fine_tune --config=config/mockingjay_libri_MelBase.yaml --ckpt=mockingjay_libri_sd1337_MelBase/mockingjay-500000.ckpt
+# using apc representations
+python3 runner_mockingjay.py --train_cpc_phone --run_apc
+```
 
 ## Task 2 - Training and Testing of the Sentimental Classification Task
 Run the following command to train a sentiment classifier:
