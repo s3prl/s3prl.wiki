@@ -21,9 +21,10 @@ python3 runner_mockingjay.py --test_phone --run_mockingjay --fine_tune --config=
 # testing apc representations
 python3 runner_mockingjay.py --test_phone --run_apc
 ```
-To link and compare with the [CPC work](https://arxiv.org/pdf/1807.03748.pdf), we can train with the identical aligned phone labels and train/test split as in the CPC paper, edit the following attributes in your `.yaml` config files, and use the following commands:
+To link and compare with the [CPC work](https://arxiv.org/pdf/1807.03748.pdf), we can train with the identical [aligned phone labels and train/test split](https://drive.google.com/drive/folders/1BhJ2umKH3whguxMwifaKtSra0TgAbtfb) as in the CPC paper. Make sure that you have followed the instructions in the [preprocessing wiki page](https://github.com/andi611/Mockingjay-Speech-Representation/wiki/Mockingjay-Preprocessing-Instructions#downstream-task-preprocessing---phone-classification), then edit the following attributes in your `.yaml` config files, and use the following commands:
 ```yaml
-# mockingjay_libri.yaml
+# mockingjay_libri_fmllrBase.yaml
+data_path: 'data/libri_fmllr_cmvn' # Features extracted by Kaldi (http://www.kaldi-asr.org/downloads/build/6/trunk/egs/librispeech/)
 phone_path: 'data/cpc_phone'
 train_set: ['train-clean-100']  
 ```
