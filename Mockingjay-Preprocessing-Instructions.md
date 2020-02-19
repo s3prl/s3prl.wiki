@@ -3,8 +3,10 @@ Preprocessing scripts may be executed directly if the LibriSpeech dataset is pla
 ```bash
 # Defualt
 python3 preprocess.py --feature_type=mel
-# To train on different input / output target features:
-python3 preprocess.py --feature_type=linear 
+# To train on different input / output target features, options are:
+python3 preprocess.py --feature_type=linear
+python3 preprocess.py --feature_type=mfcc
+python3 preprocess.py --feature_type=fbank
 ```
 The datasets that needs to be processed are: 0, 1, and 5:
 ```
@@ -24,7 +26,7 @@ python3 preprocess.py --data_path=<path to LibriSpeech on your computer>
 ```
 ***Warning:** If you encounter a subprocess problem like [this](https://imgur.com/a/3rvApMZ), install [sentencepiece](https://github.com/google/sentencepiece#installation) to resolve the issue.*
 
-There are other `feature_type` available, including: `=fbank`, `=mfcc`. You may check the parameter type and default value by using the option ```--help``` for each script.
+You may check the parameter type and default value by using the option ```--help``` for each script.
 
 ## Downstream Task Preprocessing - Phone Classification
 Download the [phone alignment dataset](http://bit.ly/libri_alignment) for LibriSpeech, generated using the [Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/). The downloaded [`libri_alignment.zip`](http://bit.ly/libri_alignment) should be placed under the [`data/`](data/) directory and unzipped:
@@ -41,6 +43,7 @@ To use the CPC phone alignment data, use the following command:
 cd data/cpc_phone
 unzip converted_aligned_phones.zip
 ```
+***Warning:** Note that you need to use [Kaldi extracted features](https://github.com/andi611/Mockingjay-Speech-Representation/wiki/Extracting-acoustic-features-with-the-Kaldi-toolkit) for these phone alignments, which corresponds to a feature/label for every 10ms.*
 
 ## Downstream Task Preprocessing - Sentiment Classification
 The **AUDIO FILES** can be downloaded from [here](http://immortal.multicomp.cs.cmu.edu/raw_datasets/CMU_MOSEI.zip). After unzipping, the target audio files will be located at `Raw/Audio/Full/WAV_16000`.
