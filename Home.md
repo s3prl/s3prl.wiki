@@ -1,1 +1,1 @@
-Welcome to the Mockingjay-Speech-Representation-Learning wiki!
+Welcome to the S3PRL wiki!
