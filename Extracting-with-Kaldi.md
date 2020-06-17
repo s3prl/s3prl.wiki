@@ -16,7 +16,7 @@ export PATH
 - As a first test to check the installation, open a bash shell, type `copy-feats` or `hmm-info` and make sure no errors appear.
 
 ### Preprocessing LibriSpeech
-1. Dump the codes in [src/kaldi_egs_librispeech_s5/](src/kaldi_egs_librispeech_s5/) to your `$KALDI_ROOT/egs/librispeech/s5/`.
+1. Dump the codes in [src/kaldi_egs_librispeech_s5/](https://github.com/andi611/Self-Supervised-Speech-Pretraining-and-Representation-Learning/tree/master/src/kaldi_egs_librispeech_s5) to your `$KALDI_ROOT/egs/librispeech/s5/`.
 2. If running on a single machine, change the following lines in `$KALDI_ROOT/egs/librispeech/s5/cmd.sh` and replace `queue.pl` to `run.pl`.
     - Change the lines to:
 ```
@@ -79,7 +79,7 @@ train_set: ['train-other-500', 'train-clean-360', 'train-clean-100']
 
 ### Preprocessing Timit
 1. Download the TIMIT dataset from the [LDC website](https://catalog.ldc.upenn.edu/LDC93S1).
-2. Dump the codes in [src/kaldi_egs_timit_s5/](src/kaldi_egs_timit_s5/) to your `$KALDI_ROOT/egs/timit/s5/`.
+2. Dump the codes in [src/kaldi_egs_timit_s5/](https://github.com/andi611/Self-Supervised-Speech-Pretraining-and-Representation-Learning/tree/master/src/kaldi_egs_timit_s5) to your `$KALDI_ROOT/egs/timit/s5/`.
 3. Run the Kaldi s5 baseline of TIMIT (Remember to modify the paths in `run.sh` to your own):
 ```bash
 cd kaldi/egs/timit/s5
